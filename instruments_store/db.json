@@ -1,0 +1,62 @@
+{
+  "usuarios": [
+    {
+      "id": "b5a5",
+      "nombreUsuario": " Ranses_A",
+      "correoElectronico": "ransesalvir@gmail.com",
+      "contraseña": "Ranses2008",
+      "rol": "admin"
+    },
+    {
+      "id": "01f1",
+      "nombreUsuario": "PepitoGamer",
+      "correoElectronico": "pepito123@gmail.com",
+      "contraseña": "pepito123",
+      "rol": "cliente"
+    },
+    {
+      "id": "0b60",
+      "nombreUsuario": " LaCebolla",
+      "correoElectronico": "lacebolla2",
+      "contraseña": "lacebolla",
+      "rol": "admin"
+    },
+    {
+      "id": "c282",
+      "nombreUsuario": " Auron",
+      "correoElectronico": "aurelio12",
+      "contraseña": "aure123",
+      "rol": "cliente"
+    },
+    {
+      "id": "079f",
+      "nombreUsuario": "Pepe",
+      "correoElectronico": "pepe@pepe.pepe",
+      "contraseña": "pepe",
+      "rol": "cliente"
+    },
+    {
+      "id": "43c1",
+      "nombreUsuario": "Ranses Alvir",
+      "correoElectronico": "ransesalfwdcostarica@gmail.com",
+      "contraseña": "Ranses",
+      "rol": "admin"
+    }
+  ],
+  "productos": [
+    {
+      "id": "f9a0",
+      "nombre": "Guitarra Eléctrica Gibson Les Paul ",
+      "precio": "350000",
+      "imagen": "https://media.nidux.net/pull/700/700/14582/5910-product-6977cadcc922d-24.webp",
+      "descripcion": "Guitarra ideal para generos pesados y solos"
+    },
+    {
+      "id": "2a19",
+      "nombre": "Batería Acústica Yamaha",
+      "precio": "300000",
+      "imagen": "https://media.nidux.net/pull/700/700/14582/5630-product-6931ce2d9b273-bateria-de-percusion-rydeen-rdp2f5blg-gm2f53a-yamaha-1-600x600.jpg",
+      "descripcion": "Dura pal´ dembow 🗣️🗣️"
+    }
+  ]
+}

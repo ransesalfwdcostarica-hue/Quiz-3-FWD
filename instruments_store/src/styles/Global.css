@@ -1,0 +1,191 @@
+:root {
+  --vintage-beige: #0a0a0a; /* Changed to dark background */
+  --vintage-gold: #C9A227;
+  --vintage-black: #1A1A1A;
+  --vintage-yellow: #E8C547;
+  --vintage-white: #ffffff;
+}
+
+body {
+  background-color: var(--vintage-beige);
+  color: var(--vintage-white); /* Changed to white for readability on black */
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--vintage-gold); /* Ensure titles stand out */
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: var(--vintage-black) !important;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.navbar-brand-custom {
+  color: var(--vintage-gold) !important;
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+.nav-link-custom {
+  color: var(--vintage-white) !important;
+  font-weight: 500;
+  margin: 0 0.8rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link-custom::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--vintage-yellow);
+  transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: var(--vintage-yellow) !important;
+}
+
+.nav-link-custom:hover::after {
+  width: 100%;
+}
+
+/* Buttons */
+.btn-vintage {
+  background-color: var(--vintage-gold);
+  color: var(--vintage-black);
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-vintage:hover {
+  background-color: var(--vintage-yellow);
+  color: var(--vintage-black);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn-explore {
+  background-color: var(--vintage-gold);
+  color: var(--vintage-black);
+  font-weight: 800;
+  border-radius: 5px;
+  padding: 8px 20px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-explore:hover {
+  background-color: var(--vintage-yellow);
+  box-shadow: 0 0 10px var(--vintage-yellow);
+}
+
+/* Cards */
+.card-vintage {
+  background-color: #1a1a1a;
+  color: var(--vintage-white);
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-vintage:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.card-vintage .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Hero Section */
+.hero-vintage {
+  background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.6)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+  color: var(--vintage-white);
+  border-bottom: 5px solid var(--vintage-gold);
+}
+
+.hero-title-vintage {
+  font-size: 4.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--vintage-gold);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Forms */
+.form-container-vintage {
+  background-color: #1a1a1a;
+  color: var(--vintage-white);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border-top: 5px solid var(--vintage-gold);
+}
+
+.form-control-vintage {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.form-control-vintage:focus {
+  border-color: var(--vintage-gold);
+  box-shadow: 0 0 0 0.2rem rgba(201, 162, 39, 0.25);
+}
+
+/* Tables */
+.table-vintage {
+  background-color: #1a1a1a;
+  color: var(--vintage-white);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.table-vintage thead th {
+  background-color: var(--vintage-black);
+  color: var(--vintage-gold);
+  padding: 18px;
+  border: none;
+}
+
+.table-vintage tbody td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
